@@ -1,0 +1,8 @@
+# compiled binary
+/recon-pipeline
+
+# default output dir
+/recon-output/
+
+# go
+*.test
